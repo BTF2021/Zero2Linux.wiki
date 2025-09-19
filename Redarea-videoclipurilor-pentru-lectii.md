@@ -1,3 +1,6 @@
+>[!IMPORTANT]
+> Incepand cu 1.2, nu se mai pot reda videoclipuri. Aceasta pagina nu se mai aplica pentru versiunile noi
+
 ## Probleme cu VideoStreamPlayer
 Godot are o metoda de a reda videoclipurile, prin intermediul nodului VideoStreamPlayer, dar exista probleme legate de implementarea curenta:
 
